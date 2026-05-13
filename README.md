@@ -4,6 +4,12 @@
 
 DevPilot 是一款桌面端工作流编排工具，专为管理长周期 AI 编程工作流而设计。它提供可视化的工作区管理界面，支持里程碑追踪、文件实时监控和蓝图模板系统。
 
+您需要了解HardnessEngineering和Open Spec等相关知识
+
+https://github.com/walkinglabs/learn-harness-engineering
+
+https://github.com/Fission-AI/OpenSpec
+
 ---
 
 ## 技术架构
